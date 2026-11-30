@@ -1,0 +1,13 @@
+name = "Wildness"
+author = "miaoning"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "07423f0e60505521df83deca1256ee1331ed24ad652da5b39219145de341ee7e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
