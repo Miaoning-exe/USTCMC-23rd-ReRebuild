@@ -54,6 +54,5 @@ packwiz mr add Inventory Profiles Next
 packwiz mr add Iris Shaders
 packwiz cf add JER Integration
 packwiz mr add Just Enough Characters
-packwiz mr add Legendary Tooltips
 packwiz mr add Mouse Tweaks
 packwiz mr add Travelers Titles

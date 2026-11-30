@@ -1,4 +1,4 @@
-name = "Wildness"
+name = "23rd-ReRebuild"
 author = "miaoning"
 version = "0.0.1"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a85d147eab8edd430d33ac5c178ec6e3da98f8fa1e137709bc9be45f580f9f8a"
+hash = "88e71717600e712a697fd65d06802c3445d525cffd0265f277fbc123f91b9246"
 
 [versions]
 minecraft = "1.21.1"
