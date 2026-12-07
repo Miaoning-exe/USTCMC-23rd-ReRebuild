@@ -35,15 +35,24 @@ packwiz mr add LDLib
 packwiz mr add Smooth Boot
 
 # Tech
+packwiz mr add AdvancedAE
 packwiz mr add AE2
 packwiz mr add AE2 Wireless Terminals
+packwiz mr add Applied Mekanistics
 packwiz mr add Create
 packwiz mr add Create: Connected
 packwiz mr add Create: Copycats+
 packwiz mr add Create: Enchantment Industry
 packwiz mr add Create: Power Loader
 packwiz mr add Immersive Engineering
+packwiz cf add https://www.curseforge.com/minecraft/mc-mods/immersive-mechanical
 packwiz mr add Immersive Petroleum
+packwiz mr add Mekanism
+packwiz mr add Mekanism Elements
+packwiz cf add Mekanism Extras
+packwiz mr add Mekanism Generators
+packwiz mr add Mekanism Tools
+
 
 # Terrain & Environment
 packwiz cf add FreeTerraForged

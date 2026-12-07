@@ -2,11 +2,16 @@ hash-format = "sha256"
 
 [[files]]
 file = "ModList.md"
-hash = "f4a7c6e51fb36c00d7f8de6c6596ec61e1ee26cc0d916ae629c8e79c8b817034"
+hash = "2040ac79b6a3ffcc7a817f30855bc340c1127bf33d5e4d21b6fe2e367285ea43"
 
 [[files]]
 file = "Modpack Cheatingsheet.md"
 hash = "12bd91c9ad6ae2aba46b23f0c61aca1eac80c85682d456c5985385855f524298"
+
+[[files]]
+file = "mods/advancedae.pw.toml"
+hash = "44791600b6d51fed024525689166334f8e3bc97cce2acef9190f244319ea6cf8"
+metafile = true
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -26,6 +31,11 @@ metafile = true
 [[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "0b00e3fcc86a4ab7744269fc576bb23180a29dc0e44954511907a8b5386e3f53"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "bd25db756e368a27d83240e4345e4cc26d0237943ef0ca56603db1de4e0818f3"
 metafile = true
 
 [[files]]
@@ -195,7 +205,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -226,6 +236,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "6402e490353bada3b41d1859552a270256e42835de115d5a56f179c247c01dba"
+metafile = true
+
+[[files]]
+file = "mods/immersive-mechanical.pw.toml"
+hash = "d9b3475c6f70649d7823e537ec88b7a71cf6e6e29d993262f82dd6e156fe055b"
 metafile = true
 
 [[files]]
@@ -404,6 +419,31 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "40e280329d8fc1d94224d039f14bf19cc43472fccc1e0eb35cdb85ae715fcbaf"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-elements.pw.toml"
+hash = "8864677d51cb409a9967f53d424270bac400019c3c16f3a0cf8f9735cdeb7511"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-extras.pw.toml"
+hash = "efbfbadc52ed321056cb43a7a70a521ed9657640e6132c63ed81741a4feb3f91"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "0ec2ceb5602df266d2e07bdc0bc409cdd3d325a6b5136554787779cdf8057a27"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "efafea92ef966ffe7c3c31209b643a9bbcccb3a8a5a02347b49ff50e015980fe"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
 metafile = true
 
 [[files]]
