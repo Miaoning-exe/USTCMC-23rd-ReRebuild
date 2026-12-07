@@ -1,0 +1,13 @@
+name = "TofuCraftReload"
+filename = "tofucraft-1.21.1-12.20.10.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/69rMY8bC/versions/bspQ6li9/tofucraft-1.21.1-12.20.10.1.jar"
+hash-format = "sha512"
+hash = "2897938610ed7ef80fdf601591b3b413eb20124d934e00794596df38b2570f6a5309b8ec9373f1eeec2b78bce32ff6f0a37cdec239c596435002f05a565ae6a4"
+
+[update]
+[update.modrinth]
+mod-id = "69rMY8bC"
+version = "bspQ6li9"

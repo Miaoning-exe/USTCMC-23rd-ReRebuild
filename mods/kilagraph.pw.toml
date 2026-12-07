@@ -1,0 +1,13 @@
+name = "KilaGraph"
+filename = "kilagraph-neoforge-1.21.1-21.1.0.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zZO0N3W6/versions/zqSVEn5z/kilagraph-neoforge-1.21.1-21.1.0.18.jar"
+hash-format = "sha512"
+hash = "e962964544e0173fb23d4a1c16f8f6ea56a14f0d16dc175d025df1de4e58719dc5995e8ddce6a9984d4044ed0ba1ffe5625e784d02d79a53103f85da0252fa3b"
+
+[update]
+[update.modrinth]
+mod-id = "zZO0N3W6"
+version = "zqSVEn5z"
