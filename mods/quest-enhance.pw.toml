@@ -1,0 +1,13 @@
+name = "FTB Quest Enhance"
+filename = "quest_enhance-1.21.1-neoforge-3.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "50c9f403a4c5b4a06ecab72ac535368934d85f17"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10100201
+project-id = 1610171

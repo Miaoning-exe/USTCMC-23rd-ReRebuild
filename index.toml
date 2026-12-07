@@ -9,6 +9,11 @@ file = "Modpack Cheatingsheet.md"
 hash = "12bd91c9ad6ae2aba46b23f0c61aca1eac80c85682d456c5985385855f524298"
 
 [[files]]
+file = "mods/actually-additions.pw.toml"
+hash = "3fd67e682e6c03107722cbe2cae5a0d55f742d9ee32df8471a1d47cbaac77b52"
+metafile = true
+
+[[files]]
 file = "mods/advancedae.pw.toml"
 hash = "44791600b6d51fed024525689166334f8e3bc97cce2acef9190f244319ea6cf8"
 metafile = true
@@ -59,6 +64,21 @@ hash = "674cf9b5ec67632a6a70c39be8015cfdf9fc6f21062d40c9351604c8c0c1741b"
 metafile = true
 
 [[files]]
+file = "mods/betterf3.pw.toml"
+hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+metafile = true
+
+[[files]]
+file = "mods/codechicken-lib.pw.toml"
+hash = "1e1678b169096708fcb92496f251260471221554f70ca0dab1b99f2a6b72ea7b"
+metafile = true
+
+[[files]]
 file = "mods/colorful-hearts.pw.toml"
 hash = "18bfdb8dbf1c125a9724369b50d8523113813c07525c9aee7d0e63147001e48b"
 metafile = true
@@ -69,8 +89,18 @@ hash = "20f428659bba55b5e0b6db2947d9cca0413c5a7cf473a8d4121dfd2699db0001"
 metafile = true
 
 [[files]]
+file = "mods/construction-sticks.pw.toml"
+hash = "01234d366f292e438e1c0f30a91a5f514dc208a70755bfcd4e15959767ad0478"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "b1a067b9ffa6fccc188f33e54f5cde4cc9d00f18e2b50c978e6b687b4ef74ec9"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "529db3d713e4ab48e128f74841f6f90f0f1aed44b57fdb1cc9475de69b59b77a"
 metafile = true
 
 [[files]]
@@ -136,6 +166,21 @@ metafile = true
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
 hash = "5b0e9216eec9e85d82fdf796629c41f74596ddd6ab94bf0296c7a53a73d761da"
+metafile = true
+
+[[files]]
+file = "mods/elevatormod.pw.toml"
+hash = "58a52192b85fb49a4b772cd54677f84515a2dfc26a14d54eb880ed01f1186c5a"
+metafile = true
+
+[[files]]
+file = "mods/ender-storage.pw.toml"
+hash = "302bd3b2339329f655f6bd46c3fe198a3bdd2eff755f9b64b2c1ebc10d3399c0"
+metafile = true
+
+[[files]]
+file = "mods/enderio.pw.toml"
+hash = "f0482bc4672da66931ed8b0ddcf734461f85066c4fc85d2a787594efd8756d41"
 metafile = true
 
 [[files]]
@@ -216,6 +261,16 @@ metafile = true
 [[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
+metafile = true
+
+[[files]]
+file = "mods/hostile-neural-networks.pw.toml"
+hash = "534542ea5df1738d5a0a4690fda61afd9c1bc04a2d7b35903218eb972b2d64ff"
+metafile = true
+
+[[files]]
+file = "mods/hpslib.pw.toml"
+hash = "2766e781e0c9872e2dcfff0c8aeeda4ad697d5f1e63d992266d0c86a18c05f38"
 metafile = true
 
 [[files]]
@@ -512,6 +567,11 @@ hash = "26943af2fab4bde348a5c680796972672c2b2c717a42dbaa53d6a6ef6ae44738"
 metafile = true
 
 [[files]]
+file = "mods/placebo.pw.toml"
+hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
+metafile = true
+
+[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
@@ -529,6 +589,11 @@ metafile = true
 [[files]]
 file = "mods/probejs.pw.toml"
 hash = "9ea823bd03ce9811c59d00646203f5cb8560a7dacd9352f4b5e6865f7d05fcfd"
+metafile = true
+
+[[files]]
+file = "mods/quest-enhance.pw.toml"
+hash = "235462e5c932cc058ed9014ca6510b3539a27d54068ae53932a8c2c5ba01a39a"
 metafile = true
 
 [[files]]

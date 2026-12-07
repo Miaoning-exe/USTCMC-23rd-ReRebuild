@@ -32,6 +32,7 @@ packwiz mr add ModernFix
 packwiz mr add Spark
 
 # Client
+packwiz mr add BetterF3
 packwiz mr add Colorful Hearts
 packwiz mr add Controlling
 packwiz mr add Ding

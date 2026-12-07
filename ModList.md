@@ -1,7 +1,12 @@
 # Auxiliary
+packwiz mr add Construction Sticks
+packwiz mr add Cooking for Blockheads
+packwiz mr add Ender Storage
+packwiz cf add FTB Essentials
 packwiz cf add https://www.curseforge.com/minecraft/mc-mods/iron-chests
 packwiz mr add Sophisticated Backpacks
 packwiz mr add StorageDrawers
+packwiz mr add ElevatorMod
 packwiz mr add Polymorph
 packwiz mr add Ponder For Kaleidoscope Cookery
 
@@ -35,6 +40,7 @@ packwiz mr add LDLib
 packwiz mr add Smooth Boot
 
 # Tech
+packwiz mr add Actually Additions
 packwiz mr add AdvancedAE
 packwiz mr add AE2
 packwiz mr add AE2 Wireless Terminals
@@ -44,6 +50,8 @@ packwiz mr add Create: Connected
 packwiz mr add Create: Copycats+
 packwiz mr add Create: Enchantment Industry
 packwiz mr add Create: Power Loader
+packwiz mr add EnderIO
+packwiz mr add Hostile Neural Networks
 packwiz mr add Immersive Engineering
 packwiz cf add https://www.curseforge.com/minecraft/mc-mods/immersive-mechanical
 packwiz mr add Immersive Petroleum
@@ -62,6 +70,7 @@ packwiz mr add Serene seasons
 # Tweaks
 packwiz mr add Almost Unified
 packwiz cf add https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge
+packwiz cf add Quest Enhance
 packwiz mr add KubeJS Create
 packwiz mr add KubeJS Additions
 packwiz mr add Multiblocked2
