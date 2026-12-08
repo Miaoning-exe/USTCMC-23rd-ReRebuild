@@ -692,6 +692,16 @@ hash = "01cab903b1a7f77aa4f28c7fab24e7fa09b376b18c77b487b7ba34e0afc57813"
 metafile = true
 
 [[files]]
+file = "mods/watermedia-binaries.pw.toml"
+hash = "a4ccff31ef64a7823469b8e72b85008eaa0e16990e800b07aefe51bbd327817e"
+metafile = true
+
+[[files]]
+file = "mods/watermedia.pw.toml"
+hash = "485889f0c6703d062cb8f5e242872e32a256ec7cc43d9cea4cd8fe4a15930b16"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "870219130f6ab3005d0ed77ff73070074bd2780f09ef67f57d5d9a2199b40e9f"
 metafile = true
